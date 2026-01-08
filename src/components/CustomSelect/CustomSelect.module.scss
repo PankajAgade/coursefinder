@@ -1,0 +1,32 @@
+.selectContainer {
+    max-width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+
+    :global(.input-group-text) {
+        border: 1px solid #E0E0E0;
+        padding-left: 12px;
+    }
+
+    .iconWrapper {
+        border-radius: 8px 0px 0px 8px;
+    }
+    
+    .selectInput {
+        border-radius: 0px 8px 8px 0px;
+    }
+
+    :global(.form-select) {
+        border: 1px solid #E0E0E0;
+        color: #8E8E8E;
+        font-size: 14px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-family: 'DM Sans', sans-serif;
+
+        // &:focus {
+        //   border-color: $primary;
+        //   box-shadow: none;
+        // }
+    }
+}

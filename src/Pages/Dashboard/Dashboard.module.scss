@@ -1,0 +1,129 @@
+
+$rightSectionWidth: 20.5rem;
+
+.pageWrapper {
+    padding: 2.25rem 1.3rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+    .topSection {
+        flex: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+
+        div:first-child {
+            flex: 1;
+
+            p {
+                font-weight: 400;
+                font-size: 1.5rem;
+                line-height: 150%;
+                color: #0E1B2C;
+
+                span {
+                    font-weight: 700;
+                }
+
+            }
+        }
+
+        div:last-child {
+            width: $rightSectionWidth;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+
+            button {
+                padding: 0.62rem 1rem;
+                gap: 8px;
+                border-width: 1px;
+                border-radius: 4px;
+                border-style: solid;
+
+                font-weight: 500;
+                font-size: 0.875rem;
+                line-height: 150%;
+                text-align: center;
+                text-transform: capitalize;
+
+                &:first-child {
+                    background: #FFFFFF;
+                    color: #226CF5;
+                    border-color: #226CF5;
+                }
+
+                &:last-child {
+                    background: #226CF5;
+                    color: #FFFFFF;
+                    border-color: #FFFFFF;
+                }
+            }
+        }
+    }
+
+    .leftSection {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .rightSection {
+        width: $rightSectionWidth;
+    }
+}
+
+.filterInput {
+    flex: 0 1 calc(33.33% - 1rem);
+}
+
+.numberCardSection {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+
+    .numberCard {
+        border-radius: 8px;
+        padding: 1.5rem 2px 1.9rem 2px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        flex: 1;
+
+        .count {
+            font-weight: 500;
+            font-size: 1.8rem;
+            line-height: 150%;
+            text-align: center;
+            vertical-align: middle;
+            margin: 0;
+        }
+
+        .label {
+            font-weight: 400;
+            font-size: 0.8rem;
+            line-height: 150%;
+            text-align: center;
+            vertical-align: middle;
+            color: #3B3B3B;
+            margin: 0;
+        }
+
+        .bottomLabel {
+            padding: 0 0.5rem;
+            border-radius: 3px;
+            border-width: 1px;
+            border-style: solid;
+            background: #FFFFFF;
+            position: absolute;
+
+            bottom: -0.5rem;
+        }
+    }
+}

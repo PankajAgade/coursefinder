@@ -1,0 +1,50 @@
+.applicationsSectionWrapper {
+    display: flex;
+    flex-direction: column;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #DBDBDB;
+    box-shadow: 0px 1px 20px 0px #0000000F;
+    background: #FFFFFF;
+    border-radius: 8px;
+
+    .topSection {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        padding: 1.18rem 1.9rem;
+
+        .headerSection {
+            font-weight: 700;
+            font-size: 1rem;
+            line-height: 150%;
+            text-transform: capitalize;
+            color: #3B3B3B;
+        }
+
+        .tabList {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        .tabItem {
+            border-radius: 4px;
+            padding: 6px 10px;
+            border-radius: 4px;
+
+            font-weight: 700;
+            font-size: 0.87rem;
+            line-height: 150%;
+            text-align: center;
+            text-transform: capitalize;
+
+            color: #3B3B3B;
+            &.activeTab {
+                color: #226CF5;
+                background: #EBF2FF;
+            }
+        }
+    }
+}
