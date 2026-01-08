@@ -6,7 +6,7 @@ import * as bootstrap from 'bootstrap'
 import { BrowserRouter } from "react-router";
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
+  <BrowserRouter basename='/coursefinder'>
     <StrictMode>
       <App />
     </StrictMode>
