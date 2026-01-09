@@ -77,6 +77,10 @@
             flex-direction: column;
             .contentSide {
                 order: 2;
+                align-items: center;
+                P {
+                    text-align: center;
+                }
             }
             .graphicsSide {
                 order: 1;
