@@ -12,6 +12,7 @@
         align-items: center;
         justify-content: space-between;
         overflow: hidden;
+        gap: 1rem;
 
         .contentSide {
             display: flex;
@@ -69,6 +70,16 @@
             img {
                 max-height: 240px;
                 object-fit: contain;
+            }
+        }
+
+        @media (max-width: 600px) {
+            flex-direction: column;
+            .contentSide {
+                order: 2;
+            }
+            .graphicsSide {
+                order: 1;
             }
         }
     }
