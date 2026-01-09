@@ -1,0 +1,55 @@
+.newsCard {
+    border-radius: 12px;
+    // max-width: 450px;
+    padding: 10px;
+}
+
+.cardTitle {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 150%;
+    color: #3B3B3B;
+}
+
+.iconCircle {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.newsContent {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.customIndicators {
+    position: relative;
+    margin-top: 25px;
+    margin-bottom: 0;
+
+    button {
+        width: 8px !important;
+        height: 8px !important;
+        border-radius: 50% !important;
+        background-color: #d1d1d1 !important;
+        border: none !important;
+        margin: 0 4px !important;
+        opacity: 1 !important;
+        transition: background-color 0.3s ease;
+
+        &.active {
+            background-color: #263238 !important;
+        }
+    }
+}

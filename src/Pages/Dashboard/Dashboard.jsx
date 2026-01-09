@@ -3,6 +3,11 @@ import styles from "./Dashboard.module.scss";
 import FilterBar from './FilterBar';
 import NumberCardSection from './NumberCardSection';
 import ApplicationsSection from './ApplicationsSection/ApplicationsSection';
+import NewsBulletin from './NewsBulletin/NewsBulletin';
+import Events from './Events/Events';
+import QuickLinks from './QuickLinks';
+import ContactRM from './ContactRM';
+import Banner from './Banner/Banner';
 
 export default function Dashboard() {
     return (
@@ -23,9 +28,13 @@ export default function Dashboard() {
                 <FilterBar />
                 <NumberCardSection />
                 <ApplicationsSection />
+                <Banner />
             </div>
             <div className={styles.rightSection}>
-
+                <NewsBulletin />
+                <Events />
+                <QuickLinks />
+                <ContactRM />
             </div>
         </div>
     );

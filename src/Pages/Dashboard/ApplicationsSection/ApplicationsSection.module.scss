@@ -7,6 +7,7 @@
     box-shadow: 0px 1px 20px 0px #0000000F;
     background: #FFFFFF;
     border-radius: 8px;
+    padding-bottom: 1rem;
 
     .topSection {
         display: flex;
@@ -33,6 +34,7 @@
             border-radius: 4px;
             padding: 6px 10px;
             border-radius: 4px;
+            cursor: pointer;
 
             font-weight: 700;
             font-size: 0.87rem;
@@ -41,10 +43,101 @@
             text-transform: capitalize;
 
             color: #3B3B3B;
+
             &.activeTab {
                 color: #226CF5;
                 background: #EBF2FF;
             }
         }
+    }
+
+    .tableSection {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+.customTable {
+    width: 100%;
+    thead {
+        background: #EBEEF1;
+
+        th {
+            color: #939393;
+        }
+    }
+
+    th,
+    td {
+        font-weight: 500;
+        font-size: 0.875rem;
+        line-height: 150%;
+        color: #3B3B3B;
+        padding: 0.5rem;
+
+        &:first-child {
+            padding-left: 1.8rem;
+        }
+
+        &:last-child {
+            padding-right: 1.8rem;
+        }
+
+        div {
+
+            &.programCell,
+            &.universityCell {
+                overflow: hidden;
+                white-space: nowrap;
+                text-overflow: ellipsis;
+                width: 7rem;
+            }
+
+            p {
+                margin: 0;
+
+                &:nth-child(2) {
+                    color: #939393;
+                }
+            }
+        }
+    }
+}
+
+.paginationSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    padding-top: 1rem;
+
+    &>div {
+        cursor: pointer;
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: #FFFFFF;
+    }
+
+    .pageNumber {
+        border: 1px solid #EBEBEB;
+        
+        font-weight: 700;
+        font-size: 0.875rem;
+        line-height: 150%;
+        color: #3B3B3B;
+        
+        &.activePage {
+            box-shadow: 0px 2px 15px 0px #0000001A;
+            color: #0E1B2C;
+        }
+    }
+
+    .rotate180 {
+        transform: rotate(180deg);
     }
 }

@@ -1,0 +1,98 @@
+.bannerWrapper {
+    margin-bottom: 2rem;
+    position: relative;
+
+    .bannerContainer {
+        background: linear-gradient(267.79deg, #00163E 9.08%, #1347A6 88.55%, #226CF5 114.71%);
+        border-radius: 8px;
+        padding: 1.75rem 2.56rem;
+        box-shadow: 0px 1px 15px 0px #00000008;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        overflow: hidden;
+
+        .contentSide {
+            display: flex;
+            flex-direction: column;
+            gap: 0.62rem;
+
+            p {
+                margin: 0;
+                color: #FFFFFF;
+
+                &:first-child {
+                    font-weight: 700;
+                    font-size: 1rem;
+                    line-height: 150%;
+                    text-transform: capitalize;
+                }
+
+                &:nth-child(2) {
+                    font-weight: 500;
+                    font-size: 1.5rem;
+                    line-height: 132%;
+                }
+
+                &:nth-child(3) {
+                    font-weight: 400;
+                    font-size: 1rem;
+                    line-height: 130%;
+                }
+            }
+
+            .getStartedBtn {
+                background-color: white;
+                padding: 0.62rem 1.25rem;
+                transition: transform 0.2s;
+                box-shadow: 0px 2px 0px 0px #0000000B;
+                border-radius: 4px;
+                font-weight: 700;
+                font-size: 1rem;
+                line-height: 1.5rem;
+                text-align: center;
+                text-transform: capitalize;
+                color: #1854C1;
+                border: none;
+                width: fit-content;
+
+                &:hover {
+                    transform: scale(1.05);
+                }
+            }
+        }
+
+        .graphicsSide {
+            position: relative;
+
+            img {
+                max-height: 240px;
+                object-fit: contain;
+            }
+        }
+    }
+}
+
+
+
+
+.customIndicators {
+    bottom: -30px;
+    margin: 0;
+
+    button {
+        width: 8px !important;
+        height: 8px !important;
+        border-radius: 50% !important;
+        background-color: #d1d1d1 !important;
+        border: none !important;
+        opacity: 1 !important;
+        margin: 0 4px !important;
+        transition: background-color 0.3s;
+
+        &.active {
+            background-color: #344767 !important;
+        }
+    }
+}

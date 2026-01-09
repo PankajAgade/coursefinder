@@ -1,6 +1,6 @@
 .sidebar {
     padding: 2.5rem 0.8rem;
-    width: 16.5rem;
+    // min-width: 16.5rem;
     background: #FFFFFF;
     border-right: 1px solid #EBEBEB;
     box-shadow: 0px 0px 16px 0px #9393930A;
@@ -67,4 +67,46 @@
         line-height: 150%;
         color: #3B3B3B;
     }
+}
+
+.sidebarMinimizeButton {
+    width: 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+
+    &>div {
+        position: absolute;
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+
+        border-width: 1px;
+        border-style: solid;
+        border-color: #EBEBEB;
+        border-radius: 50%;
+        background: #FFFFFF;
+        border: 1px solid #EBEBEB;
+        box-shadow: 0px 2px 8px 0px #9393933D;
+
+        margin-top: 1.25rem;
+    }
+
+    &.sidebarMinimizeFloatButton {
+        &>div {
+            margin-left: calc(16.5rem + 4.8rem + 2rem);
+            z-index: 2;
+        }
+    }
+}
+
+.sidebarIsFloat {
+    position: fixed;
+    z-index: 1;
+    height: calc(100% - 76px);
+    box-sizing: border-box;
 }
