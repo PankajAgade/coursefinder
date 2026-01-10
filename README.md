@@ -1,18 +1,20 @@
-# React + Vite
+# CourseFinder Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Demo
+Link: https://pankajagade.github.io/coursefinder/
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Tech Stack
+    - Frontend Library: React + vite
+    - Styling: Bootstrap 5: Used for grid layout and base components.
+    - SCSS Modules: Used for component-specific styles to ensure zero class-name conflicts.
+    - Routing: React Router DOM
 
-## React Compiler
+# Key Features
+    - Reusable Components: Developed a library of modular components to ensure UI consistency.
+    - Dynamic Routing: Implemented client-side routing.
+    - Standardized Page Layout: Created a Master Layout wrapper to manage consistent headers and sidebars across different views.
+    - Responsive Design: Fully optimized for Mobile, Tablet, and Desktop.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Running the App
+    - npm run dev

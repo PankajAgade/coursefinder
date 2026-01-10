@@ -31,10 +31,14 @@ export default function Dashboard() {
                 <Banner />
             </div>
             <div className={styles.rightSection}>
-                <NewsBulletin />
-                <Events />
-                <QuickLinks />
-                <ContactRM />
+                <div className={styles.upperSubSection}>
+                    <NewsBulletin />
+                    <Events />
+                </div>
+                <div className={styles.lowerSubSection}>
+                    <QuickLinks />
+                    <ContactRM />
+                </div>
             </div>
         </div>
     );
