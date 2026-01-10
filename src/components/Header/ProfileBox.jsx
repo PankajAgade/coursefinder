@@ -19,7 +19,7 @@ export default function ProfileBox({ forSideBar = false }) {
                     <ChevronLeft size={16} strokeColor={forSideBar ? "#226CF5" : "#FFFFFF"} />
                 </div>
             </div>
-            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1" style={{width: "15rem"}}>
+            <ul className="dropdown-menu" aria-labelledby="dropdownMenuButton1" style={{width: "15rem"}}>
                 <li>
                     <div className={`${styles.whatsNewContainer} ${styles.forSideBar} dropdown-item`}>
                         <img src={speakerImg} alt="Speaker" width="22" height="22" />
@@ -32,8 +32,8 @@ export default function ProfileBox({ forSideBar = false }) {
                         <span>Notification</span>
                     </div>
                 </li>
-                <li><hr class="dropdown-divider" /></li>
-                <li><div class="dropdown-item" href="#">Logout</div></li>
+                <li><hr className="dropdown-divider" /></li>
+                <li><div className="dropdown-item" href="#">Logout</div></li>
             </ul>
         </>
     )
